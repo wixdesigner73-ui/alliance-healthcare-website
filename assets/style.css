@@ -72,9 +72,9 @@ section{margin-top:96px}
 /* collage */
 .collage{position:relative;aspect-ratio:1032/513;margin-top:42px}
 .collage img{position:absolute;object-fit:cover;border-radius:30px;top:0}
-.c1{left:0;width:45.5%;height:60%}
-.c2{left:48.4%;width:19%;height:60%;filter:grayscale(1) brightness(1.08)}
-.c3{left:56.3%;width:43.7%;height:100%;object-position:60% 50%;clip-path:url(#ell)}
+.c1{left:0;width:45%;height:60%}
+.c2{left:47%;width:19%;height:60%;filter:grayscale(1) brightness(1.08)}
+.c3{left:56%;width:44%;height:100%;object-position:60% 50%;clip-path:url(#ell)}
 .feedback{display:flex;align-items:center;gap:32px;width:52%;margin-top:-13%;position:relative}
 .feedback h3{font:600 15px/1.5 Poppins,sans-serif}
 .feedback h3 .ico{margin-bottom:8px}
